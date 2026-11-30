@@ -281,7 +281,7 @@ function AppRoutes() {
       <div style={styles.wrapper}>
         <div style={styles.centered}>
           <Ghost size={48} strokeWidth={1.5} />
-          <div style={{ fontSize: '0.9rem' }}>Verbinden met Firebase…</div>
+          <div style={{ fontSize: '0.9rem' }}>SkipFlow wordt gestart…</div>
         </div>
       </div>
     );
